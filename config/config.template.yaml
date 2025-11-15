@@ -1,0 +1,39 @@
+# Azure Synapse Financial Crime Analysis Configuration
+
+# Application settings
+app:
+  name: "Azure Synapse Financial Crime Demo"
+  version: "1.0.0"
+  debug: false
+
+# Database configuration
+database:
+  host: "localhost"
+  port: 5432
+  name: "fincrime_demo"
+  user: "demo_user"
+  password: "demo_password"
+
+# API configuration
+api:
+  host: "0.0.0.0"
+  port: 8000
+  api_key: "demo-api-key-12345"
+
+# Analytics settings
+analytics:
+  risk_threshold: 0.8
+  batch_size: 1000
+  enable_ml: true
+
+# Logging configuration
+logging:
+  level: "INFO"
+  file: "logs/app.log"
+  max_size: "10MB"
+  backup_count: 5
+
+# External services
+external:
+  azure synapse_endpoint: "your-endpoint-here"
+  azure synapse_credentials: "your-credentials-here"
