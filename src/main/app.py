@@ -105,3 +105,31 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+def main():
+    """Main entry point for the application."""
+    app = FinCrimeApp()
+
+    print("🚀 Financial Crime Analysis Demo")
+    print("=" * 40)
+
+    scenarios = [
+        ("Suspicious Transaction Analysis", app.run_suspicious_transaction_analysis),
+        ("Customer Risk Assessment", app.run_customer_risk_assessment),
+        ("Regulatory Reporting", app.run_regulatory_reporting)
+    ]
+
+    for name, scenario_func in scenarios:
+        print(f"\n📋 {name}")
+        print("-" * 30)
+
+        try:
+            result = scenario_func()
+            print(f"✅ {name} completed successfully")
+        except Exception as e:
+            print(f"❌ Error in {name}: {str(e)}")
+
+    print(f"\n🎉 Demo completed successfully!")
+
+if __name__ == "__main__":
+    main()
